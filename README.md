@@ -1,16 +1,13 @@
-## Hi there 👋
 
-<!--
-**GabrielBueno-sl/GabrielBueno-sl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# GabrielBueno-sl
 
-Here are some ideas to get you started:
+Gabriel Bueno da Silva
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 🚀 Sobre mim
+Meu nome é Gabriel tenho 16 anos e atualmente estou estudanto no IFPR no qual estou cursando técnico em informática 2/4 
+
+
+## 🛠 Habilidades
+Java,HTML
+
